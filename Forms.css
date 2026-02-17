@@ -1,0 +1,10 @@
+fieldset{
+    width: 50%;
+    margin: 50px auto;
+    color: blue;
+    background: linear-gradient(180deg, blue, red);
+
+}
+legend{
+    background: linear-gradient(180deg,orange,yellow)
+}
